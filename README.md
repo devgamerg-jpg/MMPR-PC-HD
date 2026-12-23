@@ -13,6 +13,8 @@ Edição da comunidade para Windows de 64 bits. Jogue a campanha clássica ou es
 
 O ZIP contém o jogo para PC e o atualizador. A ROM é fornecida pelo jogador. A edição *The Movie* é incompatível.
 
+Na primeira abertura da v1.0.14, aguarde a etapa **Preparando ROM**. O jogo prepara os escudos da fábrica e o áudio das arenas a partir do seu cartucho. Os dados ficam no seu computador e são recriados automaticamente se estiverem ausentes ou danificados. Mantenha a ROM disponível em todas as aberturas.
+
 ## Como atualizar
 
 A partir da versão 1.0.0, o jogo verifica se existe uma edição mais recente ao abrir. Se houver, escolha **Atualizar agora** para baixar, instalar na mesma pasta e reiniciar. A ROM, a pasta `Partidas` e as artes em `Arte-Personalizada` permanecem intactas.
