@@ -4,6 +4,8 @@ Edição da comunidade para Windows de 64 bits. Jogue a campanha clássica ou es
 
 **[Baixar a versão mais recente](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/latest)**
 
+**v1.0.15** corrige o carregamento da fase 5 (Reator) em 2K (1440p), tanto após a fase 4 quanto por senha. A [v1.0.14](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/tag/v1.0.14) continua disponível.
+
 ## Primeira instalação
 
 1. Na seção **Assets** da versão, baixe o arquivo `MMPR-PC-HD-v…-Sem-ROM.zip`.
@@ -13,7 +15,7 @@ Edição da comunidade para Windows de 64 bits. Jogue a campanha clássica ou es
 
 O ZIP contém o jogo para PC e o atualizador. A ROM é fornecida pelo jogador. A edição *The Movie* é incompatível.
 
-Na primeira abertura da v1.0.14, aguarde a etapa **Preparando ROM**. O jogo prepara os escudos da fábrica e o áudio das arenas a partir do seu cartucho. Os dados ficam no seu computador e são recriados automaticamente se estiverem ausentes ou danificados. Mantenha a ROM disponível em todas as aberturas.
+Na primeira abertura, aguarde a etapa **Preparando ROM**. O jogo prepara os escudos da fábrica e o áudio das arenas a partir do seu cartucho. Os dados ficam no seu computador e são recriados automaticamente se estiverem ausentes ou danificados. Mantenha a ROM disponível em todas as aberturas.
 
 ## Como atualizar
 
