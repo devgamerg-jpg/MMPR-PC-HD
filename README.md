@@ -13,6 +13,12 @@ A v1.0.18 inclui o atualizador automático do Fighting. Se você usa uma versão
 
 Abra `MMPR-Fighting-HD.exe` e selecione a sua ROM de **Mighty Morphin Power Rangers — The Fighting Edition (USA)**. Mantenha a pasta `Arte` junto do executável. Use **Enter** ou **Start** para avançar a abertura e **Esc** para ajustar controles e resolução. **F7** alterna entre o visual clássico e o HD.
 
+## MMPR PC HD v1.0.20
+
+- Billy e Kimberly receberam 360 poses novas nas quatro roupas civis.
+- O J2 pode arremessar bancos e barris, quebrar portas e destruir naves. Os aliados usam objetos e especiais.
+- O salvamento com cinco Rangers mantém a equipe e a posição da partida. F5 salva, F6 muda o espaço e F8 carrega.
+
 ## MMPR PC HD v1.0.17
 
 - Na fase 1, os postes de madeira ficam junto à grade e o muro termina na coluna de tijolos.
