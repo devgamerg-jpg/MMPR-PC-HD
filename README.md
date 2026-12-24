@@ -2,8 +2,8 @@
 
 ## Downloads para Windows 64 bits
 
-- [MMPR PC HD v1.0.16 — campanha e cooperativo](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.16/MMPR-PC-HD-v1.0.16-Sem-ROM.zip)
-- [MMPR — The Fighting Edition HD — lutas de Zords](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.16/MMPR-Fighting-HD-Sem-ROM.zip)
+- [MMPR PC HD v1.0.17 — campanha e cooperativo](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.17/MMPR-PC-HD-v1.0.17-Sem-ROM.zip)
+- [MMPR — The Fighting Edition HD — lutas de Zords](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.17/MMPR-Fighting-HD-Sem-ROM.zip)
 
 Extraia cada ZIP em uma pasta separada. Cada jogo pede sua própria ROM americana de Super Nintendo, em formato .smc ou .sfc. Nenhum pacote inclui ROM.
 
@@ -11,9 +11,14 @@ Extraia cada ZIP em uma pasta separada. Cada jogo pede sua própria ROM american
 
 Abra `MMPR-Fighting-HD.exe` e selecione a sua ROM de **Mighty Morphin Power Rangers — The Fighting Edition (USA)**. Mantenha a pasta `Arte` junto do executável. Use **Enter** ou **Start** para avançar a abertura e **Esc** para ajustar controles e resolução. **F7** alterna entre o visual clássico e o HD.
 
-## MMPR PC HD v1.0.16
+## MMPR PC HD v1.0.17
 
-A campanha recebeu correções no piso e no movimento do laboratório da fase 5, monitores numerados e ajustes no capacete do Ranger Branco na guarda. A [v1.0.15](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/tag/v1.0.15) continua disponível.
+- Na fase 1, os postes de madeira ficam junto à grade e o muro termina na coluna de tijolos.
+- No modo equipe, aliados extras soltam o inimigo quando o agarrão é interrompido e ele fica preso aos pés.
+- Entre 50% e 58%, a barra mostra o preparo dos golpes e dos trajes de cada Ranger.
+- Ampliamos a reserva de áudio para reduzir cortes breves, inclusive nas morfagens. A abertura pode pular quadros de imagem atrasados para acompanhar o som.
+
+A [v1.0.16](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/tag/v1.0.16) continua disponível.
 
 ### Primeira instalação
 
