@@ -1,12 +1,21 @@
-# MMPR PC HD
+# MMPR PC HD e The Fighting Edition HD
 
-Edição da comunidade para Windows de 64 bits. Jogue a campanha clássica ou escolha a Equipe de Seis para jogar sozinho, em dupla local ou com a IA.
+## Downloads para Windows 64 bits
 
-**[Baixar a versão mais recente](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/latest)**
+- [MMPR PC HD v1.0.16 — campanha e cooperativo](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.16/MMPR-PC-HD-v1.0.16-Sem-ROM.zip)
+- [MMPR — The Fighting Edition HD — lutas de Zords](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.16/MMPR-Fighting-HD-Sem-ROM.zip)
 
-**v1.0.15** corrige o carregamento da fase 5 (Reator) em 2K (1440p), tanto após a fase 4 quanto por senha. A [v1.0.14](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/tag/v1.0.14) continua disponível.
+Extraia cada ZIP em uma pasta separada. Cada jogo pede sua própria ROM americana de Super Nintendo, em formato .smc ou .sfc. Nenhum pacote inclui ROM.
 
-## Primeira instalação
+## The Fighting Edition HD
+
+Abra `MMPR-Fighting-HD.exe` e selecione a sua ROM de **Mighty Morphin Power Rangers — The Fighting Edition (USA)**. Mantenha a pasta `Arte` junto do executável. Use **Enter** ou **Start** para avançar a abertura e **Esc** para ajustar controles e resolução. **F7** alterna entre o visual clássico e o HD.
+
+## MMPR PC HD v1.0.16
+
+A campanha recebeu correções no piso e no movimento do laboratório da fase 5, monitores numerados e ajustes no capacete do Ranger Branco na guarda. A [v1.0.15](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/tag/v1.0.15) continua disponível.
+
+### Primeira instalação
 
 1. Na seção **Assets** da versão, baixe o arquivo `MMPR-PC-HD-v…-Sem-ROM.zip`.
 2. Extraia o ZIP inteiro em uma pasta onde você possa gravar arquivos.
@@ -17,7 +26,7 @@ O ZIP contém o jogo para PC e o atualizador. A ROM é fornecida pelo jogador. A
 
 Na primeira abertura, aguarde a etapa **Preparando ROM**. O jogo prepara os escudos da fábrica e o áudio das arenas a partir do seu cartucho. Os dados ficam no seu computador e são recriados automaticamente se estiverem ausentes ou danificados. Mantenha a ROM disponível em todas as aberturas.
 
-## Como atualizar
+### Como atualizar o MMPR PC HD
 
 A partir da versão 1.0.0, o jogo verifica se existe uma edição mais recente ao abrir. Se houver, escolha **Atualizar agora** para baixar, instalar na mesma pasta e reiniciar. A ROM, a pasta `Partidas` e as artes em `Arte-Personalizada` permanecem intactas.
 
