@@ -2,7 +2,7 @@
 
 ## Downloads para Windows 64 bits
 
-- [MMPR PC HD v1.0.19 — campanha e cooperativo](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.19/MMPR-PC-HD-v1.0.19-Sem-ROM.zip)
+- [MMPR PC HD v1.0.20 — campanha e cooperativo](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.20/MMPR-PC-HD-v1.0.20-Sem-ROM.zip)
 - [MMPR — The Fighting Edition HD v1.0.18 — lutas de Zords](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.18/MMPR-Fighting-HD-Sem-ROM.zip)
 
 Extraia cada ZIP em uma pasta separada. Cada jogo pede sua própria ROM americana de Super Nintendo, em formato .smc ou .sfc. Nenhum pacote inclui ROM.
