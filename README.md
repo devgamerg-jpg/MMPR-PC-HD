@@ -2,7 +2,7 @@
 
 ## Downloads para Windows 64 bits
 
-- [MMPR PC HD v1.0.24 — campanha e cooperativo](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.24/MMPR-PC-HD-v1.0.24-Sem-ROM.zip)
+- [MMPR PC HD v1.0.26 — campanha e cooperativo](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.26/MMPR-PC-HD-v1.0.26-Sem-ROM.zip)
 - [MMPR — The Fighting Edition HD v1.0.18 — lutas de Zords](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.18/MMPR-Fighting-HD-Sem-ROM.zip)
 
 Extraia cada ZIP em uma pasta separada. Cada jogo pede sua própria ROM americana de Super Nintendo, em formato .smc ou .sfc. Nenhum pacote inclui ROM.
@@ -13,7 +13,7 @@ A v1.0.18 inclui o atualizador automático do Fighting. Se você usa uma versão
 
 Abra `MMPR-Fighting-HD.exe` e selecione a sua ROM de **Mighty Morphin Power Rangers — The Fighting Edition (USA)**. Mantenha a pasta `Arte` junto do executável. Use **Enter** ou **Start** para avançar a abertura e **Esc** para ajustar controles e resolução. **F7** alterna entre o visual clássico e o HD.
 
-## MMPR PC HD v1.0.24
+## MMPR PC HD v1.0.26
 
 - J2 pode apertar para baixo sobre a comida para recuperar vida. Cada jogador tem sua própria coleta.
 - A pausa preserva as posições da dupla. Em terreno plano, J1 espera se J2 ficar muito atrás no modo com dois jogadores.
