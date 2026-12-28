@@ -1,6 +1,6 @@
-1.0.3
-8AFBDD15453A8DD0E7112BE94C33B4627732CBCFA9A681567D6D2A7E648597A9
-168795131
+1.0.4
+58BF4E92E28B6444F39B52564405D93D1A6EBE2EC1AB6901A7901B4A25EF30A4
+168795106
 •  Remapeie o teclado de cada jogador com Esc e R.
 •  Tab alterna entre teclado e controle.
 •  Suporte a controles PlayStation e USB compatíveis.
