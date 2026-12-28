@@ -1,7 +1,7 @@
-1.0.0
-59FB62FA74F1222CB63F7A9AD48C81B79D64906AFFFF668BD40C556679A5BD04
-167312676
-•  Sete fases e cooperativo local.
-•  Equipe expandida, uniformes e especiais em HD.
-•  1080p por padrão e pacote opcional DDS para 1440p.
-•  Atualizações exclusivas do Movie.
+1.0.1
+EE857FF3FA56B9BF192B0CB848BAE2FF9DCD4C9048F92123DCDB5E8BA75FAF73
+167327135
+•  Remapeie o teclado de cada jogador com Esc e R.
+•  Tab alterna entre teclado e controle.
+•  Suporte a controles PlayStation e USB compatíveis.
+•  Ajustes para reduzir pequenas travadas.
