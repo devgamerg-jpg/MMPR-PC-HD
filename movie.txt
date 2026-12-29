@@ -1,6 +1,6 @@
-1.0.8
-704C5B6A64DB92C145996AE19B3BE38BAC62795D99E7D8A7A78C53BFEB43DEE4
-180802009
-• Desenho otimizado de personagens, contornos e cachoeiras.
-• Cache para 480p e 720p e pré-carregamento de roupas em segundo plano.
-• Ajustes no ritmo dos quadros e no áudio em dupla.
+1.0.9
+7E953F0AD430A5B8E94BA9CE4E8AED3070AD004959DDF51920E230C6470488B8
+180804352
+• Fase 1 com cenário HD contínuo sob o painel, sem espelhamento na escada rolante.
+• Novo acabamento metálico no corrimão e na lateral da escada.
+• Corrigidas as faixas verticais na explosão do mercado, com clarão também em ultrawide.
