@@ -1,6 +1,6 @@
-1.0.11
-0AB22DE6E0F001829885E15F9450FED1D1EE579B0797C39890A17F185378C946
-181131512
-• Corrigido o pulo do Billy da calçada para a rua.
-• Quatro novos quadros em HD para o macacão e a camisa xadrez.
-• Billy mantém as proporções na descida. A subida continua igual.
+1.0.12
+330729637475D9A551213A6DA3A22E27E2D5D39FFBDC0435075D3FA4DF5CE9BC
+181132971
+• Fase 2 com pilares fixados ao piso e proteções ajustadas a cada vão.
+• Corrigidos os cortes nas barras e nos rebites perto das correntes.
+• Piso metálico contínuo nas bordas e luminárias centralizadas.
