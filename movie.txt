@@ -1,6 +1,6 @@
-1.0.12
-330729637475D9A551213A6DA3A22E27E2D5D39FFBDC0435075D3FA4DF5CE9BC
-181132971
-• Fase 2 com pilares fixados ao piso e proteções ajustadas a cada vão.
-• Corrigidos os cortes nas barras e nos rebites perto das correntes.
-• Piso metálico contínuo nas bordas e luminárias centralizadas.
+1.0.13
+542F775DFC186D5C1F3605E27D32CC7432D718E29542CB49A67025752875DA7F
+181153374
+• Fase 5 — Vãos sinalizados na torre, ninja em HD e atirador da porta visível.
+• Portas e passarelas da fase 6 corrigidas. Pedras e prancha revistas na fase da água.
+• Sprites com suporte à GPU e à CPU. Ajustes em Adam e Cannon Top.
