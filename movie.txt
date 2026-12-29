@@ -1,6 +1,6 @@
-1.0.9
-7E953F0AD430A5B8E94BA9CE4E8AED3070AD004959DDF51920E230C6470488B8
-180804352
-• Fase 1 com cenário HD contínuo sob o painel, sem espelhamento na escada rolante.
-• Novo acabamento metálico no corrimão e na lateral da escada.
-• Corrigidas as faixas verticais na explosão do mercado, com clarão também em ultrawide.
+1.0.10
+D307886A7CDDE9861E4D1EF00BC33D42D64A0114CB05C7D8E5AA7BF2DCCE50D7
+180804608
+• O jogo agora abre em tela cheia por padrão.
+• Use F11 ou Alt+Enter para alternar entre tela cheia e janela.
+• O modo escolhido fica salvo para a próxima abertura.
