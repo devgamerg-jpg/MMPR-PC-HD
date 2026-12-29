@@ -1,6 +1,6 @@
-1.0.7
-01C9E83EE693405FA7432ACA6D7BD4FC49E8EA44F21AEDBCC151C3614D9FA9C5
-180792590
-• Pré-carregamento de sprites na abertura e antes das fases.
-• Seleção de skins mais leve e melhorias no desenho da moto, do carro e do painel em dupla.
-• Ajustes na fila de áudio para reduzir cortes na música durante quedas de desempenho.
+1.0.8
+704C5B6A64DB92C145996AE19B3BE38BAC62795D99E7D8A7A78C53BFEB43DEE4
+180802009
+• Desenho otimizado de personagens, contornos e cachoeiras.
+• Cache para 480p e 720p e pré-carregamento de roupas em segundo plano.
+• Ajustes no ritmo dos quadros e no áudio em dupla.
