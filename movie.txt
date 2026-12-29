@@ -1,7 +1,7 @@
-1.0.4
-58BF4E92E28B6444F39B52564405D93D1A6EBE2EC1AB6901A7901B4A25EF30A4
-168795106
-•  Remapeie o teclado de cada jogador com Esc e R.
-•  Tab alterna entre teclado e controle.
-•  Suporte a controles PlayStation e USB compatíveis.
-•  Ajustes para reduzir pequenas travadas.
+1.0.5
+96C33B2CEEC4A0D7F73CC995E3895C6EC00159228E8EA687D543FD0E18039F75
+172011304
+• Trocas de plano em HD de Rocky, Aisha e Kimberly e guarda civil do Billy.
+• Pátio e laboratório com ajustes nos robôs, sentinela, foguete e inimigo da espada.
+• Fuga após Ivan com novos pisos, pistões, descargas e clarão no fim do tempo.
+• Cache de veículos, otimizações em dupla e seleção automática da saída de vídeo.
