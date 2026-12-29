@@ -1,6 +1,6 @@
-1.0.6
-CA769E987E5F24E451F66DFD8FE517D54981A10D08F8D3BE3CB6E32752B5A9B5
-180785151
-• Novas poses e cores de espada para os soldados de massa.
-• Ataques da vespa e do Cannon Top revistos. Robôs danificados e fumaça do ninja corrigidos.
-• Ajustes nas plataformas da doca, nas estruturas da torre e nas passarelas do laboratório.
+1.0.7
+01C9E83EE693405FA7432ACA6D7BD4FC49E8EA44F21AEDBCC151C3614D9FA9C5
+180792590
+• Pré-carregamento de sprites na abertura e antes das fases.
+• Seleção de skins mais leve e melhorias no desenho da moto, do carro e do painel em dupla.
+• Ajustes na fila de áudio para reduzir cortes na música durante quedas de desempenho.
