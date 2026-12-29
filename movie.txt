@@ -1,7 +1,6 @@
-1.0.5
-96C33B2CEEC4A0D7F73CC995E3895C6EC00159228E8EA687D543FD0E18039F75
-172011304
-• Trocas de plano em HD de Rocky, Aisha e Kimberly e guarda civil do Billy.
-• Pátio e laboratório com ajustes nos robôs, sentinela, foguete e inimigo da espada.
-• Fuga após Ivan com novos pisos, pistões, descargas e clarão no fim do tempo.
-• Cache de veículos, otimizações em dupla e seleção automática da saída de vídeo.
+1.0.6
+CA769E987E5F24E451F66DFD8FE517D54981A10D08F8D3BE3CB6E32752B5A9B5
+180785151
+• Novas poses e cores de espada para os soldados de massa.
+• Ataques da vespa e do Cannon Top revistos. Robôs danificados e fumaça do ninja corrigidos.
+• Ajustes nas plataformas da doca, nas estruturas da torre e nas passarelas do laboratório.
