@@ -1,6 +1,6 @@
-1.0.10
-D307886A7CDDE9861E4D1EF00BC33D42D64A0114CB05C7D8E5AA7BF2DCCE50D7
-180804608
-• O jogo agora abre em tela cheia por padrão.
-• Use F11 ou Alt+Enter para alternar entre tela cheia e janela.
-• O modo escolhido fica salvo para a próxima abertura.
+1.0.11
+0AB22DE6E0F001829885E15F9450FED1D1EE579B0797C39890A17F185378C946
+181131512
+• Corrigido o pulo do Billy da calçada para a rua.
+• Quatro novos quadros em HD para o macacão e a camisa xadrez.
+• Billy mantém as proporções na descida. A subida continua igual.
