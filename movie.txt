@@ -1,6 +1,6 @@
-1.0.13
-542F775DFC186D5C1F3605E27D32CC7432D718E29542CB49A67025752875DA7F
-181153374
-• Fase 5 — Vãos sinalizados na torre, ninja em HD e atirador da porta visível.
-• Portas e passarelas da fase 6 corrigidas. Pedras e prancha revistas na fase da água.
-• Sprites com suporte à GPU e à CPU. Ajustes em Adam e Cannon Top.
+1.0.14
+828257D4B0EA15D0E7639CBEA17C7B922A6F4A376519DB2097A4C4B3198ECFCE
+181173378
+• Aisha mantém os tênis na rasteira e Billy ao agachar.
+• Especial do Ranger Vermelho em HD, com a espada erguida.
+• Escala corrigida na morfagem de Billy, Kimberly e Tommy.
