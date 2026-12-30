@@ -4,7 +4,7 @@
 
 - [MMPR — The Movie HD v1.0.4 — campanha, cooperativo e pacote 2K opcional](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/movie-v1.0.4/MMPR-Movie-HD-v1.0.4-Sem-ROM.zip)
 
-- [MMPR PC HD v1.0.30 — campanha e cooperativo](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.30/MMPR-PC-HD-v1.0.30-Sem-ROM.zip)
+- [MMPR PC HD v1.0.32 — campanha e cooperativo](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.32/MMPR-PC-HD-v1.0.32-Sem-ROM.zip)
 - [MMPR — The Fighting Edition HD v1.0.18 — lutas de Zords](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.18/MMPR-Fighting-HD-Sem-ROM.zip)
 
 Extraia cada ZIP em uma pasta separada. Cada jogo pede sua própria ROM americana de Super Nintendo, em formato .smc ou .sfc. Nenhum pacote inclui ROM.
@@ -18,6 +18,10 @@ Abra **MMPR-Movie-HD.exe** para jogar em 1080p. Para instalar o pacote DDS opcio
 A v1.0.18 inclui o atualizador automático do Fighting. Se você usa uma versão anterior, baixe o ZIP acima e mantenha a pasta Estudio junto ao executável. Nas próximas versões, você poderá atualizar ao abrir o jogo ou continuar jogando.
 
 Abra `MMPR-Fighting-HD.exe` e selecione a sua ROM de **Mighty Morphin Power Rangers — The Fighting Edition (USA)**. Mantenha a pasta `Arte` junto do executável. Use **Enter** ou **Start** para avançar a abertura e **Esc** para ajustar controles e resolução. **F7** alterna entre o visual clássico e o HD.
+
+## MMPR PC HD v1.0.32
+
+Corrigimos as animações em HD do Gênio, do Guerreiro Negro e de Cyclopsis, o disparo da Ranger Rosa e a guarda de 22 visuais. [Ver notas da versão](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/tag/v1.0.32)
 
 ## MMPR PC HD v1.0.26
 
