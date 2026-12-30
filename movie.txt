@@ -1,6 +1,7 @@
-1.0.14
-828257D4B0EA15D0E7639CBEA17C7B922A6F4A376519DB2097A4C4B3198ECFCE
-181173378
-• Aisha mantém os tênis na rasteira e Billy ao agachar.
-• Especial do Ranger Vermelho em HD, com a espada erguida.
-• Escala corrigida na morfagem de Billy, Kimberly e Tommy.
+1.0.15
+BE9A97573CC294D43D512785A175F01C497649FB04671D27085F2E63BD4F5846
+184759433
+• Mercado, escada rolante e asa do avião revisados.
+• Ajustes nos itens atrás das grades e no hangar.
+• HUD em HD ao entrar o J2 e opções em português.
+• Navegação, remapeamento e troca de controles J1/J2.
