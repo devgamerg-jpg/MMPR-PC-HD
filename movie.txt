@@ -1,6 +1,6 @@
-1.0.19
-D58F055019439A92203C00B844AD5736C9203F9935707B526696F8A5CAC51AC1
-395200943
-• Complete as 32 conquistas para abrir o Rush.
-• Vença 15 duelos para liberar os seis trajes Ninjetti.
-• Efeitos da campanha nos golpes, chefes e itens do Rush.
+1.0.20
+436CD5A1C93F7850260B170C4E59BBDC521275735DE2A43317388FE5AEEB6D38
+436533079
+• Correções no porta-aviões, rio e luta contra Skelerena.
+• Ajustes no trem, na ponte e nas animações dos inimigos.
+• Laboratório, laser e efeitos da fuga em HD.
