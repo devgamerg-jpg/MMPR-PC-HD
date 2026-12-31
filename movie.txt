@@ -1,6 +1,6 @@
-1.0.20
-436CD5A1C93F7850260B170C4E59BBDC521275735DE2A43317388FE5AEEB6D38
-436533079
-• Correções no porta-aviões, rio e luta contra Skelerena.
-• Ajustes no trem, na ponte e nas animações dos inimigos.
-• Laboratório, laser e efeitos da fuga em HD.
+1.0.21
+31944A02CEB9F697B4F7AEE2D6B8D605572A3FE05C1A7997991751367B90633B
+440702944
+• Fábrica com melhorias nas esteiras, fornos, elevadores e caminhão.
+• Correção na pose dos inimigos e no efeito de choque da Aisha.
+• Billy sem a aba branca na descida de prancha.
