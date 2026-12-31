@@ -1,6 +1,6 @@
-1.0.16
-EAF542D2147EC25409DC9B624BF0B9F39E71BC3965B3AB91BA815B9FB768947F
-392872648
+1.0.17
+6DE504A4B631FABE17635743938F7CB01847139B8C6733C4D6433DEEDD14FCF8
+392872834
 • Complete as 32 conquistas para abrir o Rush.
 • Vença 15 duelos para liberar os seis trajes Ninjetti.
 • Efeitos da campanha nos golpes, chefes e itens do Rush.
