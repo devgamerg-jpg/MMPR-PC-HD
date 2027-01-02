@@ -1,6 +1,7 @@
-1.0.21
-31944A02CEB9F697B4F7AEE2D6B8D605572A3FE05C1A7997991751367B90633B
-440702944
-• Fábrica com melhorias nas esteiras, fornos, elevadores e caminhão.
-• Correção na pose dos inimigos e no efeito de choque da Aisha.
-• Billy sem a aba branca na descida de prancha.
+1.0.22
+D661ECC7A0AC5178D6812E9E9B9AF6D840451A7F5EB3083A64073C275A2BDF0D
+447183770
+• Brocas, robôs, pisos e cronômetro da fuga corrigidos.
+• Cenários sem reflexo na base, da rua à descida de prancha.
+• Progresso de Tommy Verde e Branco e datas das conquistas em dupla.
+• Game Over e Continue em HD e aviso ao escolher a ROM do outro jogo.

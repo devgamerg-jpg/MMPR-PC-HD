@@ -2,16 +2,18 @@
 
 ## Downloads para Windows 64 bits
 
-- [MMPR — The Movie HD v1.0.4 — campanha, cooperativo e pacote 2K opcional](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/movie-v1.0.4/MMPR-Movie-HD-v1.0.4-Sem-ROM.zip)
+- [MMPR — The Movie HD v1.0.22 — campanha, cooperativo e pacote 2K opcional](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/movie-v1.0.22/MMPR-Movie-HD-v1.0.22-Sem-ROM.zip)
 
 - [MMPR PC HD v1.0.33 — campanha e cooperativo](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.33/MMPR-PC-HD-v1.0.33-Sem-ROM.zip)
 - [MMPR — The Fighting Edition HD v1.0.18 — lutas de Zords](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/download/v1.0.18/MMPR-Fighting-HD-Sem-ROM.zip)
 
 Extraia cada ZIP em uma pasta separada. Cada jogo pede sua própria ROM americana de Super Nintendo, em formato .smc ou .sfc. Nenhum pacote inclui ROM.
 
-## The Movie HD v1.0.4
+## The Movie HD v1.0.22
 
-Abra **MMPR-Movie-HD.exe** para jogar em 1080p. Para instalar o pacote DDS opcional, escolha **Esc → Resolução → 2K** e confirme o download. O atualizador é exclusivo do Movie. [Veja as novidades e as instruções](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/tag/movie-v1.0.4).
+Corrigimos as brocas e os robôs da fuga, os cenários, o cronômetro e o registro de conquistas. Game Over e Continue estão em HD. O encerramento e os créditos seguem a versão original.
+
+Abra **MMPR-Movie-HD.exe** para jogar em 1080p. Para instalar o pacote DDS opcional, escolha **Esc → Resolução → 2K** e confirme o download. O atualizador é exclusivo do Movie. [Veja as novidades e as instruções](https://github.com/devgamerg-jpg/MMPR-PC-HD/releases/tag/movie-v1.0.22).
 
 ## The Fighting Edition HD v1.0.18
 
