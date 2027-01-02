@@ -1,7 +1,5 @@
-1.0.22
-D661ECC7A0AC5178D6812E9E9B9AF6D840451A7F5EB3083A64073C275A2BDF0D
-447183770
-• Brocas, robôs, pisos e cronômetro da fuga corrigidos.
-• Cenários sem reflexo na base, da rua à descida de prancha.
-• Progresso de Tommy Verde e Branco e datas das conquistas em dupla.
-• Game Over e Continue em HD e aviso ao escolher a ROM do outro jogo.
+1.0.23
+652227B5A36BB8A6FF5E3A59F2B767F6FBB8AC473332F52FDAED577E01D528B2
+447187001
+• Trajes Ninjetti restaurados na seleção e nas fases para os seis personagens.
+• Mesmos sprites HD e morfagens, com os desbloqueios preservados.
